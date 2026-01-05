@@ -37,3 +37,7 @@ The Fake Job Posting Detector is a machine learning project designed to identify
 ### Step 1: Install dependencies
 ```bash
 pip install scikit-learn pandas numpy
+
+Step 2: Run the program
+python fake_job_detector.py
+
